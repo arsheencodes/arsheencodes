@@ -1,6 +1,6 @@
 # Hi, I'm Arsheen Khadeeja 👋
 
-**M.Tech in Data Science** (GITAM University, Hyderabad) | **B.Tech in Electrical & Electronics Engineering**  
+**M.Tech in Data Science**| **B.Tech in Electrical & Electronics Engineering**  
 Building **Edge AI**, **Deep Learning**, **Embedded / IoT Systems**, and **Data Analytics** solutions.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-arsheen--khadeeja-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arsheen-khadeeja)
@@ -12,7 +12,7 @@ Building **Edge AI**, **Deep Learning**, **Embedded / IoT Systems**, and **Data 
 ## Featured Projects
 
 ### 1. [Adaptive Early-Exit INT8 CNN for Real-Time Industrial Fault Detection](https://github.com/arsheencodes/adaptive-int8-dnn-edge-fault-detection)
-*M.Tech Project, GITAM University*
+*M.Tech Project*
 - Designed a 3-stage CNN with two confidence-based early exits for 10-class bearing fault classification (CWRU dataset): **99.13% test accuracy**, with **69.42%** of inputs exiting early to save compute.
 - Applied **INT8 quantization** via TensorFlow Lite, shrinking model size by **68.17%** (`402.06 KB` → `127.98 KB`).
 - Deployed and benchmarked on **Raspberry Pi 4**: **1.208 ms** mean latency (~39% lower than Float32 at `1.993 ms` and ~24% lower than full INT8 at `1.586 ms`).
@@ -33,7 +33,7 @@ Building **Edge AI**, **Deep Learning**, **Embedded / IoT Systems**, and **Data 
 - **Stack:** Python, C++, OpenCV, TensorFlow Lite, Raspberry Pi 4, Arduino Nano, ESP8266
 
 ### 4. [Sales and Profit Analysis of Superstore Data Using Power BI](https://github.com/arsheencodes/superstore-sales-profit-powerbi)
-*Case Study, GITAM University*
+*Case Study, Mtech*
 - Analyzed a 21-column retail orders dataset (`2.30M` Total Sales, `286.40K` Total Profit, `12.47%` Profit Margin) using **Power Query** and **Excel**.
 - Built an interactive **Power BI** dashboard with KPI cards, slicers, regional maps, yearly line trends, column charts, treemaps, and donut charts.
 - Surfaced key findings: Technology leads sales (`0.84M`) & profit (`0.15M`); East & West regions outperform South; Chairs and Tables show high sales but low profit due to heavy discounting; Consumer leads segment revenue.
